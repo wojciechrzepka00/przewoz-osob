@@ -1,5 +1,33 @@
 [
   {
+    "title": "Огляд Малопольщі мікроавтобусом — Величка, Освенцім, Закопане за один вікенд",
+    "topicKey": "Zwiedzanie Małopolski busem — Wieliczka, Oświęcim, Zakopane w jeden weekend",
+    "lang": "uk",
+    "url": "blog/uk/zwiedzanie-ma-opolski-busem-wieliczka-oswiecim-zakopane-w-jeden-weekend-uk-68903.html",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Recorrer la Pequeña Polonia en un fin de semana: Wieliczka, Oświęcim y Zakopane en bus con conductor",
+    "topicKey": "Zwiedzanie Małopolski busem — Wieliczka, Oświęcim, Zakopane w jeden weekend",
+    "lang": "es",
+    "url": "blog/es/recorrer-la-pequena-polonia-en-un-fin-de-semana-wieliczka-oswiecim-y-zakopane-en-bus-con-conductor-es-44393.html",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Exploring Małopolska by Minibus: Wieliczka, Auschwitz and Zakopane in One Weekend",
+    "topicKey": "Zwiedzanie Małopolski busem — Wieliczka, Oświęcim, Zakopane w jeden weekend",
+    "lang": "en",
+    "url": "blog/en/exploring-ma-opolska-by-minibus-wieliczka-auschwitz-and-zakopane-in-one-weekend-en-26620.html",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Zwiedzanie Małopolski busem — Wieliczka, Oświęcim, Zakopane w jeden weekend",
+    "topicKey": "Zwiedzanie Małopolski busem — Wieliczka, Oświęcim, Zakopane w jeden weekend",
+    "lang": "pl",
+    "url": "blog/pl/zwiedzanie-ma-opolski-busem-wieliczka-oswiecim-zakopane-w-jeden-weekend-pl-09628.html",
+    "date": "2026-11-22"
+  },
+  {
     "title": "Трансфер з аеропорту Катовіце-Пижовіце до Кракова та Закопаного",
     "topicKey": "Transfer z lotniska Katowice-Pyrzowice do Krakowa i Zakopanego",
     "lang": "uk",
